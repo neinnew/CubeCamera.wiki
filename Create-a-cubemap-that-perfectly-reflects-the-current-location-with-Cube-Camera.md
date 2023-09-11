@@ -10,7 +10,7 @@ Required mod: [Cubemap Replacer](https://steamcommunity.com/sharedfiles/filedeta
 2. Switch to FPS mode in ACME so that Cube Camera has the same shooting point of view.
 3. Set the rotation and tilt to zero in ACME.
 4. Take a cubemap in the Cross4x3 cubemap format with Cube Camera.
-5. Choose one from the existing installed cubemap and replace by taken cubemap. It must have the same resolution as the original image!
+5. Replace one of existing installed cubemap file (in a cubemap pack mod folder) to taken cubemap. It must have the same resolution as the existing image!
 6. Load the replaced cubemap with Cubemap Replacer.
 7. Now you can see everything is perfectly reflected.
 8. It will only match in the same position, so don't move, just rotate the screen.
