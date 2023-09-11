@@ -28,6 +28,6 @@ Required mod: [Cubemap Replacer](https://steamcommunity.com/sharedfiles/filedeta
 
 ***
 
-**[>>>>>>>>>>>>>>>>>>>>> see full 360 panorama <<<<<<<<<<<<<<<<<<<<<<<<](https://renderstuff.com/tools/360-panorama-web-viewer-embed/?image=https://i.ibb.co/bmHKdj1/2023-09-11-20-15-46.png)**
+**[>>>>>>>>>>>>>>>>>>>>> see full 360 panorama <<<<<<<<<<<<<<<<<<<<<<<<](https://renderstuff.com/tools/360-panorama-web-viewer-embed/?image=https://i.imgur.com/6YGfG7E.jpg)**
 
 ***
