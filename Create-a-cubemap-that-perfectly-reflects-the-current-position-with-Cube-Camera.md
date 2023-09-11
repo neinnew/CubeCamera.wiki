@@ -26,4 +26,8 @@ Required mod: [Cubemap Replacer](https://steamcommunity.com/sharedfiles/filedeta
 ![2023-09-11_20-14-43  Leasat -1037 968, 66 22598, 1652 789, 35 7, 76 48348](https://github.com/neinnew/CubeCamera/assets/44744452/323bcd3c-14cc-45cd-8e7d-67de8b094020)
 ![2023-09-11_20-15-56  Leasat -1037 968, 66 22598, 1652 789, -95 05421, 76 48348](https://github.com/neinnew/CubeCamera/assets/44744452/2bd12f58-f2ac-4268-8a86-dae56ab9dd1a)
 
-[full 360 panorama](https://renderstuff.com/tools/360-panorama-web-viewer-embed/?image=https://i.ibb.co/bmHKdj1/2023-09-11-20-15-46.png)
+***
+
+**[>>>>>>>>>>>>>>>>>>>>> see full 360 panorama <<<<<<<<<<<<<<<<<<<<<<<<](https://renderstuff.com/tools/360-panorama-web-viewer-embed/?image=https://i.ibb.co/bmHKdj1/2023-09-11-20-15-46.png)**
+
+***
