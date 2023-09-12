@@ -4,18 +4,18 @@
 
 ## Method
 
-Required mod: [Cubemap Replacer](https://steamcommunity.com/sharedfiles/filedetails/?id=1183931915), [ACME](https://steamcommunity.com/sharedfiles/filedetails/?id=2778750497)
+Required mod: [Cubemap Replacer](https://steamcommunity.com/sharedfiles/filedetails/?id=1183931915) or [Lumina](https://steamcommunity.com/sharedfiles/filedetails/?id=2983036781) , [ACME](https://steamcommunity.com/sharedfiles/filedetails/?id=2778750497)
 
 1. Go to the place you want to take.
 2. Switch to FPS mode in ACME so that Cube Camera has the same shooting point of view.
 3. Set the rotation and tilt to zero in ACME.
 4. Take a cubemap in the Cross4x3 cubemap format with Cube Camera.
 5. Replace one of existing installed cubemap file (in a cubemap pack mod folder) to taken cubemap. It must have the same resolution as the existing image!
-6. Load the replaced cubemap with Cubemap Replacer.
+6. Load the replaced cubemap with Cubemap Replacer or Lumina.
 7. Now you can see everything is perfectly reflected.
 8. It will only match in the same position, so don't move, just rotate the screen.
 
-* Why replace existing file: You can modify the XML to add a file you want, but there's no way to reload Cubemap Replacer, so you'll have to restart the game.
+* Why replace existing file: You can modify the XML to add a file you want, but there's no way to reload Cubemap Replacer and/or Lumina, so you'll have to restart the game.
 
 ![2023-09-11_20-11-14  Leasat -1037 968, 66 22598, 1652 789, 1 432226E-12, 76 17628](https://github.com/neinnew/CubeCamera/assets/44744452/96a8bc79-1988-437a-9501-f3984dd30435)
 ![화면 캡처 2023-09-11 201156](https://github.com/neinnew/CubeCamera/assets/44744452/42a65f7e-1aea-40fe-b55a-116afa7f099d)
